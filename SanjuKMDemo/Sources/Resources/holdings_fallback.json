@@ -1,0 +1,22 @@
+
+
+{
+    "data": {
+        "userHolding": [
+            {
+                "symbol": "AAPL",
+                "quantity": 10,
+                "ltp": 155.0,
+                "avgPrice": 150.0,
+                "close": 154.0
+            },
+            {
+                "symbol": "ICICI",
+                "quantity": 100,
+                "ltp": 118.25,
+                "avgPrice": 110,
+                "close": 105
+            }
+        ]
+    }
+}
